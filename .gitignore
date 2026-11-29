@@ -1,0 +1,15 @@
+node_modules/
+.env
+# Seguridad
+.env
+.env.*
+!.env.example
+
+# Dependencias y compilaciones
+node_modules/
+dist/
+
+# Archivos locales
+.DS_Store
+.vscode/
+*.log
